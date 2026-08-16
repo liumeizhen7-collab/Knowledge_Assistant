@@ -1,0 +1,19 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+gradio>=6,<7
+datasets>=4,<5
+llama-index-core>=0.14,<1
+llama-index-embeddings-openai>=0.5,<1
+llama-index-vector-stores-qdrant>=0.9,<1
+openai>=2,<3
+arize-phoenix-otel>=0.16,<1
+openinference-instrumentation-llama-index>=4.4,<5
+openinference-instrumentation-openai>=0.1,<1
+python-dotenv>=1,<2
+redis>=5,<6
+redisvl>=0.20,<1
+PyMuPDF>=1.26,<2
+qdrant-client>=1.15,<2
+fastembed>=0.7,<1
+torch==2.9.1+cpu
+transformers>=5,<6
